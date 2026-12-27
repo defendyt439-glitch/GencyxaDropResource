@@ -14,7 +14,7 @@ from aiogram.types import (
 )
 
 # ================= НАСТРОЙКИ =================
-BOT_TOKEN = "ВСТАВЬ_СЮДА_СВОЙ_ТОКЕН"
+BOT_TOKEN = "1780303920:fOeo3mOl_H0WPAEZCyl7zO_P27m59MYt7M4"
 WIN_FEED_CHAT_ID = ""  # Например "-1001234567890" (оставь пустым, если группа не нужна)
 DB_PATH = "gencyxa_bot.db"
 UPGRADE_RTP = 0.92
